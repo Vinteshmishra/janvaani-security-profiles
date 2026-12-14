@@ -1,0 +1,158 @@
+#version: '3.8'
+
+services:
+  mongodb:
+    image: mongo:7.0
+    container_name: voicera_mongodb
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: admin
+      MONGO_INITDB_ROOT_PASSWORD: admin123
+      MONGO_INITDB_DATABASE: voicera
+    volumes:
+      - mongodb_data:/data/db
+    networks:
+      voicera_network:
+        aliases:
+          - mongodb
+    command: mongod --bind_ip_all
+    healthcheck:
+      test: [ "CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping')" ]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  backend:
+    build:
+      context: ./src/voicera_backend
+      dockerfile: Dockerfile
+    container_name: voicera_backend
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8009:8000"
+    env_file:
+      - ./src/voicera_backend/.env
+    environment:
+      - MONGODB_HOST=mongodb
+      # Inside the compose network MinIO is `minio:9000`; the .env value
+      # (localhost:9000) is for running the backend outside Docker. Without
+      # this the backend cannot read recordings or the Workspace's data.
+      - MINIO_ENDPOINT=${MINIO_ENDPOINT:-minio:9000}
+      - MINIO_ACCESS_KEY=${MINIO_ACCESS_KEY:-minioadmin}
+      - MINIO_SECRET_KEY=${MINIO_SECRET_KEY:-minioadmin}
+      # Workspace (temporary shared storage for large tool responses). One
+      # pool for every bot; raise WORKSPACE_MAX_BYTES and redeploy to grow it.
+      - WORKSPACE_MAX_BYTES=${WORKSPACE_MAX_BYTES:-10737418240}
+      - WORKSPACE_TTL_SECONDS=${WORKSPACE_TTL_SECONDS:-1800}
+    depends_on:
+      mongodb:
+        condition: service_healthy
+      minio:
+        condition: service_healthy
+    volumes:
+      - ./src/voicera_backend:/app
+    working_dir: /app
+    networks:
+      - voicera_network
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+  minio:
+    image: quay.io/minio/minio:latest
+    container_name: voicera_minio
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:9202:9000"
+      - "127.0.0.1:9103:9001"
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+    volumes:
+      - minio_data:/data
+    networks:
+      - voicera_network
+    command: server /data --console-address ":9001"
+    healthcheck:
+      test: [ "CMD", "mc", "ready", "local" ]
+      interval: 30s
+      timeout: 20s
+      retries: 3
+
+  frontend:
+    build:
+      context: ./src/voicera_frontend
+      dockerfile: Dockerfile
+      secrets:
+        - frontend_env
+    container_name: voicera_frontend
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3009:3000"
+    env_file:
+      - ./src/voicera_frontend/.env.local
+    environment:
+      - NODE_ENV=production
+      - NEXT_PUBLIC_API_URL=${NEXT_PUBLIC_API_URL:-http://backend:8000}
+      - API_URL=${API_URL:-http://backend:8000}
+      - VOICE_SERVER_URL=${VOICE_SERVER_URL:-http://voice_server:7860}
+    networks:
+      - voicera_network
+    depends_on:
+      - backend
+
+  voice_server:
+    build:
+      context: ./src/voice_2_voice_server
+      dockerfile: Dockerfile
+    container_name: voicera_voice_server
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:7860:7860"
+    volumes:
+      - ./src/voice_2_voice_server:/app
+    working_dir: /app
+    env_file:
+      - ./src/voicera_backend/.env
+    environment:
+      # Public URL Plivo/Vobiz call back on for /answer, /plivo/answer,
+      # /plivo/hangup webhooks - MUST be reachable from the provider, not
+      # just from this machine. Override in the root .env (see .env.example)
+      # with a tunnel URL (ngrok/cloudflared) for local telephony testing;
+      # left unset it defaults to the shared staging domain.
+      - JOHNAIC_SERVER_URL=${JOHNAIC_SERVER_URL:-https://janvaani-staging-telephony.bhashini.co.in}
+      - JOHNAIC_WEBSOCKET_URL=${JOHNAIC_WEBSOCKET_URL:-wss://janvaani-staging-telephony.bhashini.co.in}
+      - VOICERA_BACKEND_URL=${VOICERA_BACKEND_URL:-http://backend:8000}
+      - INDIC_TTS_GRPC_URL=${INDIC_TTS_GRPC_URL:-voicera_ai4b_tts:8022}
+      - SRAVAANI_ASR_TRITON_URL=${SRAVAANI_ASR_TRITON_URL:-sravaani_asr:8001}
+      - MINIO_ENDPOINT=${MINIO_ENDPOINT:-minio:9000}
+      - MINIO_ACCESS_KEY=${MINIO_ACCESS_KEY:-minioadmin}
+      - MINIO_SECRET_KEY=${MINIO_SECRET_KEY:-minioadmin}
+      - MINIO_SECURE=${MINIO_SECURE:-false}
+      - LLM_FALLBACK_BASE_URL=${LLM_FALLBACK_BASE_URL:-http://host.docker.internal:11434/v1}
+      - LLM_FALLBACK_API_KEY=${LLM_FALLBACK_API_KEY:-ollama-local}
+      - LLM_FALLBACK_MODEL=${LLM_FALLBACK_MODEL:-gemma4:12b-mlx}
+      # Workspace: what stays in a call's own memory before a big download
+      # goes to the shared Workspace (bytes), and this process's cache of
+      # datasets already read from it.
+      - WORKSPACE_CALL_MEMORY_BYTES=${WORKSPACE_CALL_MEMORY_BYTES:-2097152}
+      - JOB_SEARCH_WINDOW_DAYS=${JOB_SEARCH_WINDOW_DAYS:-90}
+      - WORKSPACE_PROCESS_CACHE_BYTES=${WORKSPACE_PROCESS_CACHE_BYTES:-268435456}
+    networks:
+      - voicera_network
+    depends_on:
+      - backend
+      - minio
+
+volumes:
+  mongodb_data:
+    driver: local
+  minio_data:
+    driver: local
+
+networks:
+  voicera_network:
+    driver: bridge
+
+secrets:
+  frontend_env:
+    file: ./src/voicera_frontend/.env.local

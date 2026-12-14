@@ -1,0 +1,824 @@
+"id","name","code","shortname","countrycode","isactive","namewithshortname","createdon"
+1,"Jammu And Kashmir","1",NULL,"IN",True,"Jammu And Kashmir","2026-04-19 15:38:14.530944"
+2,"Himachal Pradesh","2",NULL,"IN",True,"Himachal Pradesh","2026-04-19 15:38:14.530944"
+3,"Punjab","3",NULL,"IN",True,"Punjab","2026-04-19 15:38:14.530944"
+4,"Chandigarh","4",NULL,"IN",True,"Chandigarh","2026-04-19 15:38:14.530944"
+5,"Uttarakhand","5",NULL,"IN",True,"Uttarakhand","2026-04-19 15:38:14.530944"
+6,"Haryana","6",NULL,"IN",True,"Haryana","2026-04-19 15:38:14.530944"
+7,"Delhi","7",NULL,"IN",True,"Delhi","2026-04-19 15:38:14.530944"
+8,"Rajasthan","8",NULL,"IN",True,"Rajasthan","2026-04-19 15:38:14.530944"
+9,"Uttar Pradesh","9",NULL,"IN",True,"Uttar Pradesh","2026-04-19 15:38:14.530944"
+10,"Bihar","10",NULL,"IN",True,"Bihar","2026-04-19 15:38:14.530944"
+11,"Sikkim","11",NULL,"IN",True,"Sikkim","2026-04-19 15:38:14.530944"
+12,"Arunachal Pradesh","12",NULL,"IN",True,"Arunachal Pradesh","2026-04-19 15:38:14.530944"
+13,"Nagaland","13",NULL,"IN",True,"Nagaland","2026-04-19 15:38:14.530944"
+14,"Manipur","14",NULL,"IN",True,"Manipur","2026-04-19 15:38:14.530944"
+15,"Mizoram","15",NULL,"IN",True,"Mizoram","2026-04-19 15:38:14.530944"
+16,"Tripura","16",NULL,"IN",True,"Tripura","2026-04-19 15:38:14.530944"
+17,"Meghalaya","17",NULL,"IN",True,"Meghalaya","2026-04-19 15:38:14.530944"
+18,"Assam","18",NULL,"IN",True,"Assam","2026-04-19 15:38:14.530944"
+19,"West Bengal","19",NULL,"IN",True,"West Bengal","2026-04-19 15:38:14.530944"
+20,"Jharkhand","20",NULL,"IN",True,"Jharkhand","2026-04-19 15:38:14.530944"
+21,"Odisha","21",NULL,"IN",True,"Odisha","2026-04-19 15:38:14.530944"
+22,"Chhattisgarh","22",NULL,"IN",True,"Chhattisgarh","2026-04-19 15:38:14.530944"
+23,"Madhya Pradesh","23",NULL,"IN",True,"Madhya Pradesh","2026-04-19 15:38:14.530944"
+24,"Gujarat","24",NULL,"IN",True,"Gujarat","2026-04-19 15:38:14.530944"
+27,"Maharashtra","27",NULL,"IN",True,"Maharashtra","2026-04-19 15:38:14.530944"
+28,"Andhra Pradesh","28",NULL,"IN",True,"Andhra Pradesh","2026-04-19 15:38:14.530944"
+29,"Karnataka","29",NULL,"IN",True,"Karnataka","2026-04-19 15:38:14.530944"
+30,"Goa","30",NULL,"IN",True,"Goa","2026-04-19 15:38:14.530944"
+31,"Lakshadweep","31",NULL,"IN",True,"Lakshadweep","2026-04-19 15:38:14.530944"
+32,"Kerala","32",NULL,"IN",True,"Kerala","2026-04-19 15:38:14.530944"
+33,"Tamil Nadu","33",NULL,"IN",True,"Tamil Nadu","2026-04-19 15:38:14.530944"
+34,"Puducherry","34",NULL,"IN",True,"Puducherry","2026-04-19 15:38:14.530944"
+35,"Andaman And Nicobar Islands","35",NULL,"IN",True,"Andaman And Nicobar Islands","2026-04-19 15:38:14.530944"
+36,"Telangana","36",NULL,"IN",True,"Telangana","2026-04-19 15:38:14.530944"
+37,"Ladakh","37",NULL,"IN",True,"Ladakh","2026-04-19 15:38:14.530944"
+38,"The Dadra And Nagar Haveli And Daman And Diu","38",NULL,"IN",True,"The Dadra And Nagar Haveli And Daman And Diu","2026-04-19 15:38:14.530944"
+
+
+id,name,code,stateid,isactive
+1,Anantnag,1,1,TRUE
+2,Budgam,2,1,TRUE
+3,Baramulla,3,1,TRUE
+4,Doda,4,1,TRUE
+5,Jammu,5,1,TRUE
+7,Kathua,7,1,TRUE
+8,Kupwara,8,1,TRUE
+10,Poonch,10,1,TRUE
+11,Pulwama,11,1,TRUE
+12,Rajouri,12,1,TRUE
+13,Srinagar,13,1,TRUE
+14,Udhampur,14,1,TRUE
+620,Kishtwar,620,1,TRUE
+621,Ramban,621,1,TRUE
+622,Kulgam,622,1,TRUE
+623,Bandipora,623,1,TRUE
+624,Samba,624,1,TRUE
+625,Shopian,625,1,TRUE
+626,Ganderbal,626,1,TRUE
+627,Reasi,627,1,TRUE
+15,Bilaspur,15,2,TRUE
+16,Chamba,16,2,TRUE
+17,Hamirpur,17,2,TRUE
+18,Kangra,18,2,TRUE
+19,Kinnaur,19,2,TRUE
+20,Kullu,20,2,TRUE
+21,Lahaul And Spiti,21,2,TRUE
+22,Mandi,22,2,TRUE
+23,Shimla,23,2,TRUE
+24,Sirmaur,24,2,TRUE
+25,Solan,25,2,TRUE
+26,Una,26,2,TRUE
+27,Amritsar,27,3,TRUE
+28,Bathinda,28,3,TRUE
+29,Faridkot,29,3,TRUE
+30,Fatehgarh Sahib,30,3,TRUE
+31,Ferozepur,31,3,TRUE
+32,Gurdaspur,32,3,TRUE
+33,Hoshiarpur,33,3,TRUE
+34,Jalandhar,34,3,TRUE
+35,Kapurthala,35,3,TRUE
+36,Ludhiana,36,3,TRUE
+37,Mansa,37,3,TRUE
+38,Moga,38,3,TRUE
+39,Sri Muktsar Sahib,39,3,TRUE
+40,Shahid Bhagat Singh Nagar,40,3,TRUE
+41,Patiala,41,3,TRUE
+42,Rupnagar,42,3,TRUE
+43,Sangrur,43,3,TRUE
+605,Barnala,605,3,TRUE
+608,S.A.S Nagar,608,3,TRUE
+609,Tarn Taran,609,3,TRUE
+651,Fazilka,651,3,TRUE
+662,Pathankot,662,3,TRUE
+737,Malerkotla,737,3,TRUE
+44,Chandigarh,44,4,TRUE
+45,Almora,45,5,TRUE
+46,Bageshwar,46,5,TRUE
+47,Chamoli,47,5,TRUE
+48,Champawat,48,5,TRUE
+49,Dehradun,49,5,TRUE
+50,Haridwar,50,5,TRUE
+51,Nainital,51,5,TRUE
+52,Pauri Garhwal,52,5,TRUE
+53,Pithoragarh,53,5,TRUE
+54,Rudraprayag,54,5,TRUE
+55,Tehri Garhwal,55,5,TRUE
+56,Udham Singh Nagar,56,5,TRUE
+57,Uttarkashi,57,5,TRUE
+58,Ambala,58,6,TRUE
+59,Bhiwani,59,6,TRUE
+60,Faridabad,60,6,TRUE
+61,Fatehabad,61,6,TRUE
+62,Gurugram,62,6,TRUE
+63,Hisar,63,6,TRUE
+64,Jhajjar,64,6,TRUE
+65,Jind,65,6,TRUE
+66,Kaithal,66,6,TRUE
+67,Karnal,67,6,TRUE
+68,Kurukshetra,68,6,TRUE
+69,Mahendragarh,69,6,TRUE
+70,Panchkula,70,6,TRUE
+71,Panipat,71,6,TRUE
+72,Rewari,72,6,TRUE
+73,Rohtak,73,6,TRUE
+74,Sirsa,74,6,TRUE
+75,Sonipat,75,6,TRUE
+76,Yamunanagar,76,6,TRUE
+604,Nuh,604,6,TRUE
+619,Palwal,619,6,TRUE
+701,Charkhi Dadri,701,6,TRUE
+792,Hansi,792,6,TRUE
+77,Central,77,7,TRUE
+78,East,78,7,TRUE
+79,New Delhi,79,7,TRUE
+80,North,80,7,TRUE
+81,North East,81,7,TRUE
+82,North West,82,7,TRUE
+83,South,83,7,TRUE
+84,South West,84,7,TRUE
+85,West,85,7,TRUE
+670,South East,670,7,TRUE
+794,Outer North,794,7,TRUE
+795,Old Delhi,795,7,TRUE
+796,Central North,796,7,TRUE
+86,Ajmer,86,8,TRUE
+87,Alwar,87,8,TRUE
+88,Banswara,88,8,TRUE
+89,Baran,89,8,TRUE
+90,Barmer,90,8,TRUE
+91,Bharatpur,91,8,TRUE
+92,Bhilwara,92,8,TRUE
+93,Bikaner,93,8,TRUE
+94,Bundi,94,8,TRUE
+95,Chittorgarh,95,8,TRUE
+96,Churu,96,8,TRUE
+97,Dausa,97,8,TRUE
+98,Dholpur,98,8,TRUE
+99,Dungarpur,99,8,TRUE
+100,Ganganagar,100,8,TRUE
+101,Hanumangarh,101,8,TRUE
+102,Jaipur,102,8,TRUE
+103,Jaisalmer,103,8,TRUE
+104,Jalore,104,8,TRUE
+105,Jhalawar,105,8,TRUE
+106,Jhunjhunu,106,8,TRUE
+107,Jodhpur,107,8,TRUE
+108,Karauli,108,8,TRUE
+109,Kota,109,8,TRUE
+110,Nagaur,110,8,TRUE
+111,Pali,111,8,TRUE
+112,Rajsamand,112,8,TRUE
+113,Sawai Madhopur,113,8,TRUE
+114,Sikar,114,8,TRUE
+115,Sirohi,115,8,TRUE
+116,Tonk,116,8,TRUE
+117,Udaipur,117,8,TRUE
+629,Pratapgarh,629,8,TRUE
+767,Deeg,767,8,TRUE
+768,Didwana-Kuchaman,768,8,TRUE
+770,Khairthal-Tijara,770,8,TRUE
+772,Phalodi,772,8,TRUE
+774,Beawar,774,8,TRUE
+775,Balotra,775,8,TRUE
+777,Salumbar,777,8,TRUE
+782,Kotputli-Behror,782,8,TRUE
+118,Agra,118,9,TRUE
+119,Aligarh,119,9,TRUE
+120,Prayagraj,120,9,TRUE
+121,Ambedkar Nagar,121,9,TRUE
+122,Auraiya,122,9,TRUE
+123,Azamgarh,123,9,TRUE
+124,Baghpat,124,9,TRUE
+125,Bahraich,125,9,TRUE
+126,Ballia,126,9,TRUE
+127,Balrampur,127,9,TRUE
+128,Banda,128,9,TRUE
+129,Bara Banki,129,9,TRUE
+130,Bareilly,130,9,TRUE
+131,Basti,131,9,TRUE
+132,Bijnor,132,9,TRUE
+133,Budaun,133,9,TRUE
+134,Bulandshahr,134,9,TRUE
+135,Chandauli,135,9,TRUE
+136,Chitrakoot,136,9,TRUE
+137,Deoria,137,9,TRUE
+138,Etah,138,9,TRUE
+139,Etawah,139,9,TRUE
+140,Ayodhya,140,9,TRUE
+141,Farrukhabad,141,9,TRUE
+142,Fatehpur,142,9,TRUE
+143,Firozabad,143,9,TRUE
+144,Gautam Buddha Nagar,144,9,TRUE
+145,Ghaziabad,145,9,TRUE
+146,Ghazipur,146,9,TRUE
+147,Gonda,147,9,TRUE
+148,Gorakhpur,148,9,TRUE
+149,Hamirpur,149,9,TRUE
+150,Hardoi,150,9,TRUE
+151,Jalaun,151,9,TRUE
+152,Jaunpur,152,9,TRUE
+153,Jhansi,153,9,TRUE
+154,Amroha,154,9,TRUE
+155,Kannauj,155,9,TRUE
+156,Kanpur Dehat,156,9,TRUE
+157,Kanpur Nagar,157,9,TRUE
+158,Kaushambi,158,9,TRUE
+159,Kheri,159,9,TRUE
+160,Kushinagar,160,9,TRUE
+161,Lalitpur,161,9,TRUE
+162,Lucknow,162,9,TRUE
+163,Hathras,163,9,TRUE
+164,Mahrajganj,164,9,TRUE
+165,Mahoba,165,9,TRUE
+166,Mainpuri,166,9,TRUE
+167,Mathura,167,9,TRUE
+168,Mau,168,9,TRUE
+169,Meerut,169,9,TRUE
+170,Mirzapur,170,9,TRUE
+171,Moradabad,171,9,TRUE
+172,Muzaffarnagar,172,9,TRUE
+173,Pilibhit,173,9,TRUE
+174,Pratapgarh,174,9,TRUE
+175,Rae Bareli,175,9,TRUE
+176,Rampur,176,9,TRUE
+177,Saharanpur,177,9,TRUE
+178,Sant Kabir Nagar,178,9,TRUE
+179,Bhadohi,179,9,TRUE
+180,Shahjahanpur,180,9,TRUE
+181,Shrawasti,181,9,TRUE
+182,Siddharthnagar,182,9,TRUE
+183,Sitapur,183,9,TRUE
+184,Sonbhadra,184,9,TRUE
+185,Sultanpur,185,9,TRUE
+186,Unnao,186,9,TRUE
+187,Varanasi,187,9,TRUE
+633,Kasganj,633,9,TRUE
+640,Amethi,640,9,TRUE
+659,Sambhal,659,9,TRUE
+660,Shamli,660,9,TRUE
+661,Hapur,661,9,TRUE
+188,Araria,188,10,TRUE
+189,Aurangabad,189,10,TRUE
+190,Banka,190,10,TRUE
+191,Begusarai,191,10,TRUE
+192,Bhagalpur,192,10,TRUE
+193,Bhojpur,193,10,TRUE
+194,Buxar,194,10,TRUE
+195,Darbhanga,195,10,TRUE
+196,Gaya,196,10,TRUE
+197,Gopalganj,197,10,TRUE
+198,Jamui,198,10,TRUE
+199,Jehanabad,199,10,TRUE
+200,Kaimur (Bhabua),200,10,TRUE
+201,Katihar,201,10,TRUE
+202,Khagaria,202,10,TRUE
+203,Kishanganj,203,10,TRUE
+204,Lakhisarai,204,10,TRUE
+205,Madhepura,205,10,TRUE
+206,Madhubani,206,10,TRUE
+207,Munger,207,10,TRUE
+208,Muzaffarpur,208,10,TRUE
+209,Nalanda,209,10,TRUE
+210,Nawada,210,10,TRUE
+211,Pashchim Champaran,211,10,TRUE
+212,Patna,212,10,TRUE
+213,Purbi Champaran,213,10,TRUE
+214,Purnia,214,10,TRUE
+215,Rohtas,215,10,TRUE
+216,Saharsa,216,10,TRUE
+217,Samastipur,217,10,TRUE
+218,Saran,218,10,TRUE
+219,Sheikhpura,219,10,TRUE
+220,Sheohar,220,10,TRUE
+221,Sitamarhi,221,10,TRUE
+222,Siwan,222,10,TRUE
+223,Supaul,223,10,TRUE
+224,Vaishali,224,10,TRUE
+611,Arwal,611,10,TRUE
+225,Gangtok,225,11,TRUE
+226,Mangan,226,11,TRUE
+227,Namchi,227,11,TRUE
+228,Gyalshing,228,11,TRUE
+741,Pakyong,741,11,TRUE
+742,Soreng,742,11,TRUE
+229,Changlang,229,12,TRUE
+230,Dibang Valley,230,12,TRUE
+231,East Kameng,231,12,TRUE
+232,East Siang,232,12,TRUE
+233,Kurung Kumey,233,12,TRUE
+234,Lohit,234,12,TRUE
+235,Lower Dibang Valley,235,12,TRUE
+236,Lower Subansiri,236,12,TRUE
+237,Papum Pare,237,12,TRUE
+238,Tawang,238,12,TRUE
+239,Tirap,239,12,TRUE
+240,Upper Siang,240,12,TRUE
+241,Upper Subansiri,241,12,TRUE
+242,West Kameng,242,12,TRUE
+243,West Siang,243,12,TRUE
+628,Anjaw,628,12,TRUE
+666,Longding,666,12,TRUE
+677,Kra Daadi,677,12,TRUE
+678,Namsai,678,12,TRUE
+679,Siang,679,12,TRUE
+718,Kamle,718,12,TRUE
+719,Lower Siang,719,12,TRUE
+723,Pakke Kessang,723,12,TRUE
+724,Leparada,724,12,TRUE
+725,Shi Yomi,725,12,TRUE
+786,Keyi Panyor,786,12,TRUE
+787,Bichom,787,12,TRUE
+244,Dimapur,244,13,TRUE
+245,Kohima,245,13,TRUE
+246,Mokokchung,246,13,TRUE
+247,Mon,247,13,TRUE
+248,Phek,248,13,TRUE
+249,Tuensang,249,13,TRUE
+250,Wokha,250,13,TRUE
+251,Zunheboto,251,13,TRUE
+613,Peren,613,13,TRUE
+614,Kiphire,614,13,TRUE
+615,Longleng,615,13,TRUE
+736,Noklak,736,13,TRUE
+757,Tseminyu,757,13,TRUE
+758,Chumoukedima,758,13,TRUE
+764,Niuland,764,13,TRUE
+765,Shamator,765,13,TRUE
+788,Meluri,788,13,TRUE
+252,Bishnupur,252,14,TRUE
+253,Chandel,253,14,TRUE
+254,Churachandpur,254,14,TRUE
+255,Imphal East,255,14,TRUE
+256,Imphal West,256,14,TRUE
+257,Senapati,257,14,TRUE
+258,Tamenglong,258,14,TRUE
+259,Thoubal,259,14,TRUE
+260,Ukhrul,260,14,TRUE
+711,Kakching,711,14,TRUE
+712,Kangpokpi,712,14,TRUE
+713,Jiribam,713,14,TRUE
+714,Noney,714,14,TRUE
+715,Pherzawl,715,14,TRUE
+716,Tengnoupal,716,14,TRUE
+717,Kamjong,717,14,TRUE
+261,Aizawl,261,15,TRUE
+262,Champhai,262,15,TRUE
+263,Kolasib,263,15,TRUE
+264,Lawngtlai,264,15,TRUE
+265,Lunglei,265,15,TRUE
+266,Mamit,266,15,TRUE
+267,Siaha,267,15,TRUE
+268,Serchhip,268,15,TRUE
+726,Hnahthial,726,15,TRUE
+727,Saitual,727,15,TRUE
+728,Khawzawl,728,15,TRUE
+269,Dhalai,269,16,TRUE
+270,North Tripura,270,16,TRUE
+271,South Tripura,271,16,TRUE
+272,West Tripura,272,16,TRUE
+652,Khowai,652,16,TRUE
+653,Sepahijala,653,16,TRUE
+654,Gomati,654,16,TRUE
+655,Unakoti,655,16,TRUE
+273,East Garo Hills,273,17,TRUE
+274,East Khasi Hills,274,17,TRUE
+275,West Jaintia Hills,275,17,TRUE
+276,Ri Bhoi,276,17,TRUE
+277,South Garo Hills,277,17,TRUE
+278,West Garo Hills,278,17,TRUE
+279,West Khasi Hills,279,17,TRUE
+656,North Garo Hills,656,17,TRUE
+657,East Jaintia Hills,657,17,TRUE
+658,South West Khasi Hills,658,17,TRUE
+663,South West Garo Hills,663,17,TRUE
+740,Eastern West Khasi Hills,740,17,TRUE
+280,Barpeta,280,18,TRUE
+281,Bongaigaon,281,18,TRUE
+282,Cachar,282,18,TRUE
+283,Darrang,283,18,TRUE
+284,Dhemaji,284,18,TRUE
+285,Dhubri,285,18,TRUE
+286,Dibrugarh,286,18,TRUE
+287,Goalpara,287,18,TRUE
+288,Golaghat,288,18,TRUE
+289,Hailakandi,289,18,TRUE
+290,Jorhat,290,18,TRUE
+291,Kamrup,291,18,TRUE
+292,Karbi Anglong,292,18,TRUE
+293,Sribhumi,293,18,TRUE
+294,Kokrajhar,294,18,TRUE
+295,Lakhimpur,295,18,TRUE
+296,Marigaon,296,18,TRUE
+297,Nagaon,297,18,TRUE
+298,Nalbari,298,18,TRUE
+299,Dima Hasao,299,18,TRUE
+300,Sivasagar,300,18,TRUE
+301,Sonitpur,301,18,TRUE
+302,Tinsukia,302,18,TRUE
+612,Chirang,612,18,TRUE
+616,Baksa,616,18,TRUE
+617,Udalguri,617,18,TRUE
+618,Kamrup Metro,618,18,TRUE
+705,Biswanath,705,18,TRUE
+706,Majuli,706,18,TRUE
+707,South Salmara Mancachar,707,18,TRUE
+708,Charaideo,708,18,TRUE
+709,Hojai,709,18,TRUE
+710,West Karbi Anglong,710,18,TRUE
+739,Bajali,739,18,TRUE
+756,Tamulpur,756,18,TRUE
+303,North 24 Parganas,303,19,TRUE
+304,South 24 Parganas,304,19,TRUE
+305,Bankura,305,19,TRUE
+306,Purba Bardhaman,306,19,TRUE
+307,Birbhum,307,19,TRUE
+308,Cooch Behar,308,19,TRUE
+309,Darjeeling,309,19,TRUE
+310,Dakshin Dinajpur,310,19,TRUE
+311,Uttar Dinajpur,311,19,TRUE
+312,Hooghly,312,19,TRUE
+313,Howrah,313,19,TRUE
+314,Jalpaiguri,314,19,TRUE
+315,Kolkata,315,19,TRUE
+316,Malda,316,19,TRUE
+317,Purba Medinipur,317,19,TRUE
+318,Paschim Medinipur,318,19,TRUE
+319,Murshidabad,319,19,TRUE
+320,Nadia,320,19,TRUE
+321,Purulia,321,19,TRUE
+664,Alipurduar,664,19,TRUE
+702,Kalimpong,702,19,TRUE
+703,Jhargram,703,19,TRUE
+704,Paschim Bardhaman,704,19,TRUE
+322,Bokaro,322,20,TRUE
+323,Chatra,323,20,TRUE
+324,Deoghar,324,20,TRUE
+325,Dhanbad,325,20,TRUE
+326,Dumka,326,20,TRUE
+327,East Singhbum,327,20,TRUE
+328,Garhwa,328,20,TRUE
+329,Giridih,329,20,TRUE
+330,Godda,330,20,TRUE
+331,Gumla,331,20,TRUE
+332,Hazaribagh,332,20,TRUE
+333,Jamtara,333,20,TRUE
+334,Koderma,334,20,TRUE
+335,Latehar,335,20,TRUE
+336,Lohardaga,336,20,TRUE
+337,Pakur,337,20,TRUE
+338,Palamu,338,20,TRUE
+339,Ranchi,339,20,TRUE
+340,Sahebganj,340,20,TRUE
+341,Saraikela Kharsawan,341,20,TRUE
+342,Simdega,342,20,TRUE
+343,West Singhbhum,343,20,TRUE
+606,Khunti,606,20,TRUE
+607,Ramgarh,607,20,TRUE
+344,Angul,344,21,TRUE
+345,Balangir,345,21,TRUE
+346,Balasore,346,21,TRUE
+347,Bargarh,347,21,TRUE
+348,Bhadrak,348,21,TRUE
+349,Boudh,349,21,TRUE
+350,Cuttack,350,21,TRUE
+351,Deogarh,351,21,TRUE
+352,Dhenkanal,352,21,TRUE
+353,Gajapati,353,21,TRUE
+354,Ganjam,354,21,TRUE
+355,Jagatsinghapur,355,21,TRUE
+356,Jajpur,356,21,TRUE
+357,Jharsuguda,357,21,TRUE
+358,Kalahandi,358,21,TRUE
+359,Kandhamal,359,21,TRUE
+360,Kendrapara,360,21,TRUE
+361,Keonjhar,361,21,TRUE
+362,Khordha,362,21,TRUE
+363,Koraput,363,21,TRUE
+364,Malkangiri,364,21,TRUE
+365,Mayurbhanj,365,21,TRUE
+366,Nabarangpur,366,21,TRUE
+367,Nayagarh,367,21,TRUE
+368,Nuapada,368,21,TRUE
+369,Puri,369,21,TRUE
+370,Rayagada,370,21,TRUE
+371,Sambalpur,371,21,TRUE
+372,Sonepur,372,21,TRUE
+373,Sundargarh,373,21,TRUE
+374,Bastar,374,22,TRUE
+375,Bilaspur,375,22,TRUE
+376,Dakshin Bastar Dantewada,376,22,TRUE
+377,Dhamtari,377,22,TRUE
+378,Durg,378,22,TRUE
+379,Janjgir-Champa,379,22,TRUE
+380,Jashpur,380,22,TRUE
+381,Uttar Bastar Kanker,381,22,TRUE
+382,Kabeerdham,382,22,TRUE
+383,Korba,383,22,TRUE
+384,Korea,384,22,TRUE
+385,Mahasamund,385,22,TRUE
+386,Raigarh,386,22,TRUE
+387,Raipur,387,22,TRUE
+388,Rajnandgaon,388,22,TRUE
+389,Surguja,389,22,TRUE
+636,Bijapur,636,22,TRUE
+637,Narayanpur,637,22,TRUE
+642,Sukma,642,22,TRUE
+643,Kondagaon,643,22,TRUE
+644,Balodabazar-Bhatapara,644,22,TRUE
+645,Gariyaband,645,22,TRUE
+646,Balod,646,22,TRUE
+647,Mungeli,647,22,TRUE
+648,Surajpur,648,22,TRUE
+649,Balrampur-Ramanujganj,649,22,TRUE
+650,Bemetara,650,22,TRUE
+734,Gaurela-Pendra-Marwahi,734,22,TRUE
+759,Khairagarh-Chhuikhadan-Gandai,759,22,TRUE
+760,Manendragarh-Chirmiri-Bharatpur(M C B),760,22,TRUE
+761,Mohla-Manpur-Ambagarh Chouki,761,22,TRUE
+762,Sakti,762,22,TRUE
+763,Sarangarh-Bilaigarh,763,22,TRUE
+390,Anuppur,390,23,TRUE
+391,Ashoknagar,391,23,TRUE
+392,Balaghat,392,23,TRUE
+393,Barwani,393,23,TRUE
+394,Betul,394,23,TRUE
+395,Bhind,395,23,TRUE
+396,Bhopal,396,23,TRUE
+397,Burhanpur,397,23,TRUE
+398,Chhatarpur,398,23,TRUE
+399,Chhindwara,399,23,TRUE
+400,Damoh,400,23,TRUE
+401,Datia,401,23,TRUE
+402,Dewas,402,23,TRUE
+403,Dhar,403,23,TRUE
+404,Dindori,404,23,TRUE
+405,Khandwa (East Nimar),405,23,TRUE
+406,Guna,406,23,TRUE
+407,Gwalior,407,23,TRUE
+408,Harda,408,23,TRUE
+409,Narmadapuram,409,23,TRUE
+410,Indore,410,23,TRUE
+411,Jabalpur,411,23,TRUE
+412,Jhabua,412,23,TRUE
+413,Katni,413,23,TRUE
+414,Khargone (West Nimar),414,23,TRUE
+415,Mandla,415,23,TRUE
+416,Mandsaur,416,23,TRUE
+417,Morena,417,23,TRUE
+418,Narsimhapur,418,23,TRUE
+419,Neemuch,419,23,TRUE
+420,Panna,420,23,TRUE
+421,Raisen,421,23,TRUE
+422,Rajgarh,422,23,TRUE
+423,Ratlam,423,23,TRUE
+424,Rewa,424,23,TRUE
+425,Sagar,425,23,TRUE
+426,Satna,426,23,TRUE
+427,Sehore,427,23,TRUE
+428,Seoni,428,23,TRUE
+429,Shahdol,429,23,TRUE
+430,Shajapur,430,23,TRUE
+431,Sheopur,431,23,TRUE
+432,Shivpuri,432,23,TRUE
+433,Sidhi,433,23,TRUE
+434,Tikamgarh,434,23,TRUE
+435,Ujjain,435,23,TRUE
+436,Umaria,436,23,TRUE
+437,Vidisha,437,23,TRUE
+638,Singrauli,638,23,TRUE
+639,Alirajpur,639,23,TRUE
+667,Agar-Malwa,667,23,TRUE
+722,Niwari,722,23,TRUE
+766,MAUGANJ,766,23,TRUE
+784,Maihar,784,23,TRUE
+785,Pandhurna,785,23,TRUE
+438,Ahmedabad,438,24,TRUE
+439,Amreli,439,24,TRUE
+440,Anand,440,24,TRUE
+441,Banas Kantha,441,24,TRUE
+442,Bharuch,442,24,TRUE
+443,Bhavnagar,443,24,TRUE
+444,Dangs,444,24,TRUE
+445,Dahod,445,24,TRUE
+446,Gandhinagar,446,24,TRUE
+447,Jamnagar,447,24,TRUE
+448,Junagadh,448,24,TRUE
+449,Kachchh,449,24,TRUE
+450,Kheda,450,24,TRUE
+451,Mahesana,451,24,TRUE
+452,Narmada,452,24,TRUE
+453,Navsari,453,24,TRUE
+454,Panch Mahals,454,24,TRUE
+455,Patan,455,24,TRUE
+456,Porbandar,456,24,TRUE
+457,Rajkot,457,24,TRUE
+458,Sabar Kantha,458,24,TRUE
+459,Surat,459,24,TRUE
+460,Surendranagar,460,24,TRUE
+461,Vadodara,461,24,TRUE
+462,Valsad,462,24,TRUE
+641,Tapi,641,24,TRUE
+668,Chhotaudepur,668,24,TRUE
+669,Mahisagar,669,24,TRUE
+672,Arvalli,672,24,TRUE
+673,Morbi,673,24,TRUE
+674,Devbhumi Dwarka,674,24,TRUE
+675,Gir Somnath,675,24,TRUE
+676,Botad,676,24,TRUE
+789,Vav-Tharad,789,24,TRUE
+466,Ahilyanagar,466,27,TRUE
+467,Akola,467,27,TRUE
+468,Amravati,468,27,TRUE
+469,Chhatrapati Sambhajinagar,469,27,TRUE
+470,Beed,470,27,TRUE
+471,Bhandara,471,27,TRUE
+472,Buldhana,472,27,TRUE
+473,Chandrapur,473,27,TRUE
+474,Dhule,474,27,TRUE
+475,Gadchiroli,475,27,TRUE
+476,Gondia,476,27,TRUE
+477,Hingoli,477,27,TRUE
+478,Jalgaon,478,27,TRUE
+479,Jalna,479,27,TRUE
+480,Kolhapur,480,27,TRUE
+481,Latur,481,27,TRUE
+482,Mumbai,482,27,TRUE
+483,Mumbai Suburban,483,27,TRUE
+484,Nagpur,484,27,TRUE
+485,Nanded,485,27,TRUE
+486,Nandurbar,486,27,TRUE
+487,Nashik,487,27,TRUE
+488,Dharashiv,488,27,TRUE
+489,Parbhani,489,27,TRUE
+490,Pune,490,27,TRUE
+491,Raigad,491,27,TRUE
+492,Ratnagiri,492,27,TRUE
+493,Sangli,493,27,TRUE
+494,Satara,494,27,TRUE
+495,Sindhudurg,495,27,TRUE
+496,Solapur,496,27,TRUE
+497,Thane,497,27,TRUE
+498,Wardha,498,27,TRUE
+499,Washim,499,27,TRUE
+500,Yavatmal,500,27,TRUE
+665,Palghar,665,27,TRUE
+502,Ananthapuramu,502,28,TRUE
+503,Chittoor,503,28,TRUE
+504,Y.S.R. Kadapa,504,28,TRUE
+505,East Godavari,505,28,TRUE
+506,Guntur,506,28,TRUE
+510,Krishna,510,28,TRUE
+511,Kurnool,511,28,TRUE
+515,Sri Potti Sriramulu Nellore,515,28,TRUE
+517,Prakasam,517,28,TRUE
+519,Srikakulam,519,28,TRUE
+520,Visakhapatnam,520,28,TRUE
+521,Vizianagaram,521,28,TRUE
+523,West Godavari,523,28,TRUE
+743,Parvathipuram Manyam,743,28,TRUE
+744,Anakapalli,744,28,TRUE
+745,Alluri Sitharama Raju,745,28,TRUE
+746,Kakinada,746,28,TRUE
+747,Dr. B.R. Ambedkar Konaseema,747,28,TRUE
+748,Eluru,748,28,TRUE
+749,Ntr,749,28,TRUE
+750,Bapatla,750,28,TRUE
+751,Palnadu,751,28,TRUE
+752,Tirupati,752,28,TRUE
+753,Annamayya,753,28,TRUE
+754,Sri Sathya Sai,754,28,TRUE
+755,Nandyal,755,28,TRUE
+790,Markapuram,790,28,TRUE
+791,Polavaram,791,28,TRUE
+524,Bagalkote,524,29,TRUE
+525,Bengaluru Urban,525,29,TRUE
+526,Bengaluru Rural,526,29,TRUE
+527,Belagavi,527,29,TRUE
+528,Ballari,528,29,TRUE
+529,Bidar,529,29,TRUE
+530,Vijayapura,530,29,TRUE
+531,Chamarajanagar,531,29,TRUE
+532,Chikkamagaluru,532,29,TRUE
+533,Chitradurga,533,29,TRUE
+534,Dakshina Kannada,534,29,TRUE
+535,Davanagere,535,29,TRUE
+536,Dharwad,536,29,TRUE
+537,Gadag,537,29,TRUE
+538,Kalaburagi,538,29,TRUE
+539,Hassan,539,29,TRUE
+540,Haveri,540,29,TRUE
+541,Kodagu,541,29,TRUE
+542,Kolar,542,29,TRUE
+543,Koppal,543,29,TRUE
+544,Mandya,544,29,TRUE
+545,Mysuru,545,29,TRUE
+546,Raichur,546,29,TRUE
+547,Shivamogga,547,29,TRUE
+548,Tumakuru,548,29,TRUE
+549,Udupi,549,29,TRUE
+550,Uttara Kannada,550,29,TRUE
+630,Chikkaballapura,630,29,TRUE
+631,Bengaluru South,631,29,TRUE
+635,Yadgir,635,29,TRUE
+738,Vijayanagara,738,29,TRUE
+551,North Goa,551,30,TRUE
+552,South Goa,552,30,TRUE
+793,Kushavati,793,30,TRUE
+553,Lakshadweep District,553,31,TRUE
+554,Alappuzha,554,32,TRUE
+555,Ernakulam,555,32,TRUE
+556,Idukki,556,32,TRUE
+557,Kannur,557,32,TRUE
+558,Kasaragod,558,32,TRUE
+559,Kollam,559,32,TRUE
+560,Kottayam,560,32,TRUE
+561,Kozhikode,561,32,TRUE
+562,Malappuram,562,32,TRUE
+563,Palakkad,563,32,TRUE
+564,Pathanamthitta,564,32,TRUE
+565,Thiruvananthapuram,565,32,TRUE
+566,Thrissur,566,32,TRUE
+567,Wayanad,567,32,TRUE
+568,Chennai,568,33,TRUE
+569,Coimbatore,569,33,TRUE
+570,Cuddalore,570,33,TRUE
+571,Dharmapuri,571,33,TRUE
+572,Dindigul,572,33,TRUE
+573,Erode,573,33,TRUE
+574,Kancheepuram,574,33,TRUE
+575,Kanniyakumari,575,33,TRUE
+576,Karur,576,33,TRUE
+577,Krishnagiri,577,33,TRUE
+578,Madurai,578,33,TRUE
+579,Nagapattinam,579,33,TRUE
+580,Namakkal,580,33,TRUE
+581,Perambalur,581,33,TRUE
+582,Pudukkottai,582,33,TRUE
+583,Ramanathapuram,583,33,TRUE
+584,Salem,584,33,TRUE
+585,Sivaganga,585,33,TRUE
+586,Thanjavur,586,33,TRUE
+587,The Nilgiris,587,33,TRUE
+588,Theni,588,33,TRUE
+589,Thiruvallur,589,33,TRUE
+590,Thiruvarur,590,33,TRUE
+591,Tiruchirappalli,591,33,TRUE
+592,Tirunelveli,592,33,TRUE
+593,Tiruvannamalai,593,33,TRUE
+594,Thoothukkudi,594,33,TRUE
+595,Vellore,595,33,TRUE
+596,Viluppuram,596,33,TRUE
+597,Virudhunagar,597,33,TRUE
+610,Ariyalur,610,33,TRUE
+634,Tiruppur,634,33,TRUE
+729,Kallakurichi,729,33,TRUE
+730,Chengalpattu,730,33,TRUE
+731,Ranipet,731,33,TRUE
+732,Tirupathur,732,33,TRUE
+733,Tenkasi,733,33,TRUE
+735,Mayiladuthurai,735,33,TRUE
+598,Karaikal,598,34,TRUE
+600,Puducherry,600,34,TRUE
+602,South Andamans,602,35,TRUE
+603,Nicobars,603,35,TRUE
+632,North And Middle Andaman,632,35,TRUE
+501,Adilabad,501,36,TRUE
+507,Hyderabad,507,36,TRUE
+508,Karimnagar,508,36,TRUE
+509,Khammam,509,36,TRUE
+512,Mahabubnagar,512,36,TRUE
+513,Medak,513,36,TRUE
+514,Nalgonda,514,36,TRUE
+516,Nizamabad,516,36,TRUE
+518,Ranga Reddy,518,36,TRUE
+522,Warangal,522,36,TRUE
+680,Nirmal,680,36,TRUE
+681,Jagitial,681,36,TRUE
+682,Peddapalli,682,36,TRUE
+683,Rajanna Sircilla,683,36,TRUE
+684,Mancherial,684,36,TRUE
+685,Kamareddy,685,36,TRUE
+686,Hanumakonda,686,36,TRUE
+687,Jayashankar Bhupalapally,687,36,TRUE
+688,Mahabubabad,688,36,TRUE
+689,Jangoan,689,36,TRUE
+690,Bhadradri Kothagudem,690,36,TRUE
+691,Sangareddy,691,36,TRUE
+692,Siddipet,692,36,TRUE
+693,Wanaparthy,693,36,TRUE
+694,Nagarkurnool,694,36,TRUE
+695,Jogulamba Gadwal,695,36,TRUE
+696,Suryapet,696,36,TRUE
+697,Yadadri Bhuvanagiri,697,36,TRUE
+698,Vikarabad,698,36,TRUE
+699,Kumuram Bheem Asifabad,699,36,TRUE
+700,Medchal Malkajgiri,700,36,TRUE
+720,Mulugu,720,36,TRUE
+721,Narayanpet,721,36,TRUE
+6,Kargil,6,37,TRUE
+9,Leh Ladakh,9,37,TRUE
+463,Daman,463,38,TRUE
+464,Diu,464,38,TRUE
+465,Dadra And Nagar Haveli,465,38,TRUE
